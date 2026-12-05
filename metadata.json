@@ -1,0 +1,6 @@
+{
+  "name": "VISION LAB AI",
+  "description": "Plataforma profissional de gerenciamento e produção de canais do YouTube e TikTok.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
